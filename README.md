@@ -25,7 +25,7 @@ How AI search finds, reads and cites web pages. The field calls this generative 
 - **[SEO case studies](https://my-portfolio-gamma-lyart-68.vercel.app/#work)**: four SaaS projects, each with the problem, the work and dated Search Console results.
 - **[CY Calculator](https://cycalculator.com)**: free calculators for building and landscaping materials. I co-founded it, write the material guides and decide which calculators come next.
 - **[Softoolist](https://softoolist.com)**: a business software directory where rankings come from reviews, not payment. I'm the founder and CEO.
-- **Open SEO Intelligence** (planning): an open-source toolkit for SEO audits that show their evidence. There is no public code yet. I'll link it here when there is something you can run.
+- **[seo-outcomes](https://github.com/Arsu391/seo-outcomes)**: an open-source tool that audits a site for technical SEO problems, tests how accurate the audit is, and measures whether a change worked. It's an early version.
 
 ## Tools
 
