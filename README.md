@@ -1,16 +1,38 @@
-## Hi there 👋
+<img src="assets/profile-header.png" alt="Arslan Ashraf, SEO Specialist. Technical SEO, search intelligence and AI search." width="100%">
 
-<!--
-**Arsu391/Arsu391** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Muhammad Arslan Ashraf, an SEO specialist in Islamabad, Pakistan, with a Computer Science degree from the National University of Technology (NUTECH). I have worked in SEO since 2022, on SaaS, eCommerce and service websites for the US, UK, Canada, UAE and EU markets.
 
-Here are some ideas to get you started:
+I'm currently an SEO Analyst at Infini8AI, where I run SEO for SaaS products in research, data analysis and education, and coordinate the SEO and development team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Portfolio and case studies](https://my-portfolio-gamma-lyart-68.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/arslanashraf042)**
+
+## What I work on
+
+| Area | What that means in practice |
+| --- | --- |
+| Technical SEO | Crawling, indexing, redirects, canonicals, internal linking, Core Web Vitals and structured data |
+| Content and search intent | Keyword and competitor research, and giving each search one page that should own it |
+| International SEO | Strategy for the US, UK, Canada, UAE and EU |
+| Platforms | WordPress, Shopify and custom-built sites |
+| Measurement | Search Console and GA4, comparing equal periods before and after a change |
+
+## What I'm studying
+
+How AI search finds, reads and cites web pages. The field calls this generative engine optimization (GEO) and answer engine optimization (AEO). I'm most interested in what can be measured, and in separating documented behaviour from guesswork.
+
+## Projects
+
+- **[SEO case studies](https://my-portfolio-gamma-lyart-68.vercel.app/#work)**: four SaaS projects, each with the problem, the work and dated Search Console results.
+- **[CY Calculator](https://cycalculator.com)**: free calculators for building and landscaping materials. I co-founded it, write the material guides and decide which calculators come next.
+- **[Softoolist](https://softoolist.com)**: a business software directory where rankings come from reviews, not payment. I'm the founder and CEO.
+- **Open SEO Intelligence** (planning): an open-source toolkit for SEO audits that show their evidence. There is no public code yet. I'll link it here when there is something you can run.
+
+## Tools
+
+- **Search and analytics:** Google Search Console, GA4, Google Tag Manager, Google Merchant Center, Bing Webmaster Tools, Microsoft Clarity
+- **Research:** Ahrefs, Semrush, Moz
+- **Web:** HTML, CSS, JavaScript, WordPress, Shopify
+
+## Get in touch
+
+If you have a technical SEO check worth automating, or you are testing how to measure AI search visibility, message me on [LinkedIn](https://www.linkedin.com/in/arslanashraf042).
